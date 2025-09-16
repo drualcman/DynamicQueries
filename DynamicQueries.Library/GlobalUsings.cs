@@ -1,0 +1,16 @@
+global using DynamicQueries.Entities.Dtos.Metadata;
+global using DynamicQueries.Entities.Dtos.Queries;
+global using DynamicQueries.Library.Controllers;
+global using DynamicQueries.Library.Entities;
+global using DynamicQueries.Library.Extentions;
+global using DynamicQueries.Library.Extentions.DataSourceExtensions;
+global using DynamicQueries.Library.Helpers;
+global using DynamicQueries.Library.Helpers.Metadata;
+global using DynamicQueries.Library.Interactors;
+global using DynamicQueries.Library.Interfaces;
+global using DynamicQueries.Library.Internals;
+global using DynamicQueries.Library.Results;
+global using DynamicQueries.Library.ValueObjects;
+global using System.Dynamic;
+global using System.Linq.Expressions;
+global using System.Reflection;

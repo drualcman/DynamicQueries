@@ -1,0 +1,50 @@
+@DynamicQueries.WebApi.Demo_HostAddress = https://localhost:7120
+
+POST {{DynamicQueries.WebApi.Demo_HostAddress}}/query/
+Content-Type: application/json
+{
+  "DataSource": "pizzas"
+}
+###
+
+POST {{DynamicQueries.WebApi.Demo_HostAddress}}/query/
+Content-Type: application/json
+{
+  "DataSource": "pizzas",
+  "FieldNames":[
+    "Name", "Id", "BasePrice"
+  ],
+  "Filters":[
+    {
+      "FieldName": "BasePrice",
+      "Operation": ">",
+      "Value": "12",
+      "JoinWithNext": "AND"
+    },
+    {
+      "FieldName": "Name",
+      "Operation": "contains",
+      "Value": "Queso"
+    }
+  ]
+}
+
+###
+
+POST {{DynamicQueries.WebApi.Demo_HostAddress}}/query/
+Content-Type: application/json
+{
+  "DataSource": "pizzas",
+  "FieldNames":[
+    "Name", "BasePrice"
+  ],
+  "Orders":[
+    {
+    "FieldName": "BasePrice",
+    "OrderType" : "DESC" 
+    }
+  ]
+}
+
+###
+GET {{DynamicQueries.WebApi.Demo_HostAddress}}/metadata/
